@@ -9,7 +9,7 @@ let rows;
 let cols;
 
 // let charSet = "Ñ@#W$9876543210?!abc;:+=-,._ ";
-let charSet = "█+=";
+let charSet = "/|\";
 
 function setup() {
   createCanvas(windowWidth, windowHeight);
