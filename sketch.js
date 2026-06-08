@@ -8,8 +8,8 @@ let verticalOffset;
 let rows;
 let cols;
 
-let charSet = "Ñ@#W$9876543210?!abc;:+=-,._ ";
-// let charSet = '█'
+// let charSet = "Ñ@#W$9876543210?!abc;:+=-,._ ";
+let charSet = "█";
 
 function setup() {
   createCanvas(windowWidth, windowHeight);
@@ -59,11 +59,10 @@ function draw() {
     let c = color(r, g, b);
 
     let bright = brightness(c);
-    
-    let fillColor = d3.interpolatePuBuGn(1 - bright / 100)
-    
-    fill(fillColor)
-    
+
+    let fillColor = d3.interpolatePuBuGn(1 - bright / 100);
+
+    fill(fillColor);
 
     let charIndex = floor(map(bright, 0, 100.1, 0, charSet.length));
 
