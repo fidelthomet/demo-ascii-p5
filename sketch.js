@@ -19,7 +19,7 @@ function setup() {
   video = createCapture(VIDEO);
   video.hide();
 
-  textSize(10);
+  textSize(20);
 
   let bounds = fontBounds("m", 0, 0);
 
